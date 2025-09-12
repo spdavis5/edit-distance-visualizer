@@ -1,7 +1,6 @@
 # Edit Distance (Levenshtein) Visualizer
 
 ![Python](https://img.shields.io/badge/python-3.x-blue.svg)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 A simple desktop application built with Python and Tkinter to visualize the **Edit Distance** algorithm. This tool generates the dynamic programming matrix used to calculate the minimum number of edits (insertions, deletions, and substitutions) required to transform one string into another.
 
