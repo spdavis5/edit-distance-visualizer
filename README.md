@@ -5,8 +5,6 @@
 
 A simple desktop application built with Python and Tkinter to visualize the **Edit Distance** algorithm. This tool generates the dynamic programming matrix used to calculate the minimum number of edits (insertions, deletions, and substitutions) required to transform one string into another.
 
-!_(It's highly recommended to add a screenshot or an animated GIF of your application here. You can name it `demo.gif` and place it in an `assets/` folder.)_
-
 ---
 
 ### Table of Contents
