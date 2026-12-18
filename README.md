@@ -55,7 +55,7 @@ To run this visualizer on your local machine:
 1.  **Clone the repository:**
 
     ```bash
-    git clone [https://github.com/YourUsername/edit-distance-visualizer.git](https://github.com/YourUsername/edit-distance-visualizer.git)
+    git clone [https://github.com/spdavis5/edit-distance-visualizer.git](https://github.com/spdavis5/edit-distance-visualizer.git)
     cd edit-distance-visualizer
     ```
 
